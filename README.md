@@ -2,7 +2,7 @@
 
 **Portfolio author** Cierra Jennings
 
-Alderline Civic Systems is a fictional govtech provider operating a municipal permit and service request portal. The exercise follows resident data from vendor intake through contract review, control assessment, and corrective action.
+Alderline Civic Systems is a fictional govtech provider that operates a municipal permit and service request portal. This cybersecurity GRC case study follows resident data through vendor intake, contract review, and a NIST CSF 2.0 gap assessment. A vendor incident tabletop turns findings into corrective actions with independent retest criteria.
 
 | Deliverable | What it shows |
 |---|---|
